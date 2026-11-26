@@ -1042,9 +1042,9 @@
       const pdfOpts = {
         margin: 0,
         filename: safeName,
-        image: { type: 'png', quality: 1 },
+        image: { type: 'jpeg', quality: 0.93 },
         html2canvas: {
-          scale: 2,
+          scale: 2.5,
           useCORS: true,
           allowTaint: false,
           backgroundColor: '#ffffff',
@@ -1054,10 +1054,9 @@
           scrollY: 0,
           width: 794,
           windowWidth: 794,
-          letterRendering: true,
           logging: false
         },
-        jsPDF: { unit: 'mm', format: 'a4', orientation: 'portrait', compress: false },
+        jsPDF: { unit: 'mm', format: 'a4', orientation: 'portrait', compress: true },
         pagebreak: isMultiPage ? { mode: ['avoid-all', 'css', 'legacy'] } : { mode: 'avoid-all' }
       };
 
